@@ -2,571 +2,691 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <meta name="description"
-        content="I.J. Boniface is a Software Development student with training in frontend development, backend development, databases, full-stack web development, and application development.">
+  <meta name="description"
+    content="Portfolio of Ikechukwu Jonathan Boniface — software development student, educator, playwright, screenwriter and poet.">
+  <meta name="author" content="Ikechukwu Jonathan Boniface">
+  <meta name="theme-color" content="#10212d">
 
-    <meta name="author" content="I.J. Boniface">
-    <meta name="theme-color" content="#ffffff">
+  <title>Ikechukwu Jonathan Boniface | Portfolio</title>
 
-    <title>Ikechukwu Boniface | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 
 <body>
 
-    <header class="site-header">
-        <nav class="nav container" aria-label="Main navigation">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-            <a href="#home" class="brand" aria-label="I.J. Boniface home">
-                I.J. Boniface<span></span>
-            </a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
 
-            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"
-                aria-controls="navigation-links">
-                ☰
-            </button>
+      <a class="brand" href="#home">Ikechukwu Jonathan Boniface<span></span></a>
 
-            <div class="nav-links" id="navigation-links">
-                <a href="#about">About</a>
-                <a href="#skills">Expertise</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#contact" class="nav-cta">Contact</a>
-            </div>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
 
-        </nav>
-    </header>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Expertise</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#creative">Creative Work</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
 
-    <main>
+    </nav>
+  </header>
 
-        <section class="hero container" id="home">
+  <main id="main">
 
-            <div class="hero-content">
+    <section class="hero container" id="home">
 
-                <p class="eyebrow">SOFTWARE DEVELOPMENT</p>
+      <div class="hero-copy">
 
-                <h1>
-                    I build digital solutions
-                    through <span>technology and creativity.</span>
-                </h1>
+        <p class="eyebrow">SOFTWARE DEVELOPMENT · CREATIVE STORYTELLING</p>
 
-                <p class="intro">
-                    I'm I.J. Boniface, a Software Development student
-                    with professional training in web technologies,
-                    database systems, full-stack development, and
-                    application development. I enjoy turning ideas
-                    into practical digital solutions.
-                </p>
+        <h1>
+          Building useful technology.
+          <span>Shaping meaningful stories.</span>
+        </h1>
 
-                <div class="hero-actions">
+        <p class="intro">
+          I’m I.J. Boniface, a Software Development student at Brigham Young University–Idaho, educator,
+          playwright, screenwriter and poet. I work across web technologies, database-driven applications
+          and creative media.
+        </p>
 
-                    <a href="#projects" class="button button-primary">
-                        Explore my work
-                    </a>
+        <div class="actions">
+          <a class="button primary" href="#projects">
+            Explore my projects
+          </a>
 
-                    <a href="https://github.com/ijboniface" target="_blank" rel="noopener noreferrer"
-                        class="button button-secondary">
-                        GitHub Profile
-                    </a>
+          <a class="button secondary" href="https://github.com/ijboniface" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+            GitHub profile
+          </a>
+        </div>
 
-                </div>
+        <p class="hero-meta">
+          <span>
+            <i class="fa-solid fa-location-dot"></i>
+            Lagos, Nigeria
+          </span>
 
-            </div>
+          <span>
+            <i class="fa-solid fa-graduation-cap"></i>
+            BYU–Idaho
+          </span>
+        </p>
 
-            <div class="hero-profile">
+      </div>
 
-                <div class="hero-image">
-                    <img src="images/profile.png" alt="Portrait of I.J. Boniface">
-                </div>
+      <div class="hero-profile">
 
-            </div>
+        <div class="hero-image">
+          <img src="images/profile.png" alt="Portrait of Ikechukwu Jonathan Boniface">
+        </div>
 
-            <div class="hero-details">
+        <p class="profile-caption">
+          <span></span>
+          Technology · Education · Creative Media
+        </p>
 
-                <div class="hero-detail">
-                    <span class="detail-label">FIELD</span>
-                    <span>Software Development</span>
-                </div>
+      </div>
 
-                <div class="hero-detail">
-                    <span class="detail-label">FOCUS</span>
-                    <span>Web & Application Development</span>
-                </div>
+    </section>
 
-                <div class="hero-detail">
-                    <span class="detail-label">EDUCATION</span>
-                    <span>Brigham Young University (BYU)</span>
-                </div>
+    <section class="section soft" id="about">
 
-                <div class="hero-detail">
-                    <span class="detail-label">GITHUB</span>
-                    <a href="https://github.com/ijboniface" target="_blank" rel="noopener noreferrer">
-                        github.com/ijboniface
-                    </a>
-                </div>
+      <div class="container split">
 
-            </div>
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>A multidisciplinary perspective, grounded in practical work.</h2>
+        </div>
 
-        </section>
+        <div class="copy">
 
-        <section class="section section-light" id="about">
+          <p>
+            I am pursuing a B.Sc. in Software Development at Brigham Young University–Idaho. My academic
+            training covers programming, web development, database systems and software development.
+          </p>
 
-            <div class="container about-layout">
-
-                <div class="section-heading">
-
-                    <p class="eyebrow">01 / ABOUT</p>
-
-                    <h2>
-                        A developer focused on building
-                        practical solutions.
-                    </h2>
-
-                </div>
-
-                <div class="section-copy">
-
-                    <p>
-                        I am a Software Development student with
-                        academic training in software engineering
-                        principles and practical web development.
-                    </p>
-
-                    <p>
-                        My training covers frontend development,
-                        backend development, database management,
-                        full-stack web development, and application
-                        development.
-                    </p>
-
-                    <p>
-                        Through academic assignments and practical
-                        projects, I continue to develop my ability
-                        to design, build, test, and improve software
-                        applications.
-                    </p>
-
-                    <p>
-                        Beyond technology, I have an interest in
-                        screenwriting and storytelling. These interests
-                        strengthen my appreciation for communication,
-                        structure, creativity, and thoughtful
-                        user experiences.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <section class="section container" id="skills">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">02 / EXPERTISE</p>
-
-                <h2>Technical capabilities</h2>
-
-                <p class="section-lead">
-                    Areas of software development covered through
-                    my academic training and practical experience.
-                </p>
-
-            </div>
-
-            <div class="skill-list">
-
-                <article class="skill-item">
-                    <span class="skill-index">01</span>
-                    <div>
-                        <h3>Frontend Development</h3>
-                        <p>
-                            HTML, CSS, JavaScript, responsive design,
-                            and interactive user interfaces.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="skill-item">
-                    <span class="skill-index">02</span>
-                    <div>
-                        <h3>Backend Development</h3>
-                        <p>
-                            Server-side programming, application logic,
-                            and connecting services.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="skill-item">
-                    <span class="skill-index">03</span>
-                    <div>
-                        <h3>Database Development</h3>
-                        <p>
-                            SQL, relational databases, data modelling,
-                            and database-driven applications.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="skill-item">
-                    <span class="skill-index">04</span>
-                    <div>
-                        <h3>Full-Stack Development</h3>
-                        <p>
-                            Building applications that integrate
-                            frontend interfaces, backend functionality,
-                            and database systems.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="skill-item">
-                    <span class="skill-index">05</span>
-                    <div>
-                        <h3>Application Development</h3>
-                        <p>
-                            Application design, development principles,
-                            and software problem-solving.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="skill-item">
-                    <span class="skill-index">06</span>
-                    <div>
-                        <h3>Development Tools</h3>
-                        <p>
-                            Visual Studio Code, Git, GitHub,
-                            and command-line development workflows.
-                        </p>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <section class="section section-dark" id="projects">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="eyebrow">03 / SELECTED WORK</p>
-
-                    <h2>Projects</h2>
-
-                    <p class="section-lead">
-                        Selected academic and practical software
-                        development projects.
-                    </p>
-
-                </div>
-
-                <div class="project-list">
-
-                    <article class="project-item">
-
-                        <div class="project-image">
-                            <div class="image-placeholder">
-                                <span>PROJECT 01</span>
-                                <strong>Daily News Reader</strong>
-                            </div>
-                        </div>
-
-                        <div class="project-content">
-
-                            <p class="project-category">WEB DEVELOPMENT</p>
-
-                            <h3>Daily News Reader</h3>
-
-                            <p>
-                                A web-based news application developed
-                                as part of my coursework, focusing on
-                                presenting news content through a
-                                functional user interface. The project
-                                is currently in development.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <span class="project-link">
-                                Currently in Development
-                            </span>
-
-                        </div>
-
-                    </article>
-
-                    <article class="project-item">
-
-                        <div class="project-image">
-                            <div class="image-placeholder">
-                                <span>PROJECT 02</span>
-                                <strong>Sleep Outside</strong>
-                            </div>
-                        </div>
-
-                        <div class="project-content">
-
-                            <p class="project-category">FRONTEND DEVELOPMENT</p>
-
-                            <h3>Sleep Outside</h3>
-
-                            <p>
-                                An e-commerce learning project involving
-                                modular JavaScript, product presentation,
-                                and dynamic web application functionality.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>JavaScript</span>
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JSON</span>
-                            </div>
-
-                            <a href="https://sleep-outside-personal.onrender.com" target="_blank"
-                                rel="noopener noreferrer" class="project-link">
-                                View Live Project
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="project-item">
-
-                        <div class="project-image">
-                            <div class="image-placeholder">
-                                <span>PROJECT 03</span>
-                                <strong>CSE 340</strong>
-                            </div>
-                        </div>
-
-                        <div class="project-content">
-
-                            <p class="project-category">
-                                BACKEND & DATABASE DEVELOPMENT
-                            </p>
-
-                            <h3>Database-Driven Application</h3>
-
-                            <p>
-                                A database-driven web application
-                                developed through coursework, involving
-                                structured information, organisations,
-                                projects, and categories.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>SQL</span>
-                                <span>Database</span>
-                                <span>Backend</span>
-                            </div>
-
-                            <a href="https://cse340-course-demo.onrender.com" target="_blank" rel="noopener noreferrer"
-                                class="project-link">
-                                View Live Project
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="project-item">
-
-                        <div class="project-image">
-                            <div class="image-placeholder">
-                                <span>PROJECT 04</span>
-                                <strong>African Film Directory</strong>
-                            </div>
-                        </div>
-
-                        <div class="project-content">
-
-                            <p class="project-category">WEB DEVELOPMENT</p>
-
-                            <h3>African Film Directory – Gospelwood</h3>
-
-                            <p>
-                                A web-based directory focused on African
-                                cinema, providing a platform for discovering
-                                African films and exploring film-related
-                                information across the continent.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Web Design</span>
-                            </div>
-
-                            <a href="https://ijboniface.github.io/wdd231/final/"
-                                target="_blank" rel="noopener noreferrer"
-                                class="project-link">
-                                View Live Project
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="project-item">
-
-                        <div class="project-image">
-                            <div class="image-placeholder">
-                                <span>PROJECT 05</span>
-                                <strong>Ikorodu Chamber</strong>
-                            </div>
-                        </div>
-
-                        <div class="project-content">
-
-                            <p class="project-category">WEB DEVELOPMENT</p>
-
-                            <h3>Ikorodu Chamber of Commerce</h3>
-
-                            <p>
-                                A community-focused website designed to
-                                present the Ikorodu business community and
-                                provide information about the local chamber
-                                and its activities.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Responsive Design</span>
-                            </div>
-
-                            <a href="https://ijboniface.github.io/wdd231/chamber/index.html"
-                                target="_blank" rel="noopener noreferrer"
-                                class="project-link">
-                                View Live Project
-                            </a>
-
-                        </div>
-
-                    </article>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section class="section container" id="education">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">04 / EDUCATION</p>
-
-                <h2>Academic background</h2>
-
-            </div>
-
-            <div class="education-entry">
-
-                <div class="education-year">
-                    EDUCATION
-                </div>
-
-                <div class="education-content">
-
-                    <h3>Brigham Young University (BYU)</h3>
-
-                    <p class="education-program">
-                        Software Development
-                    </p>
-
-                    <p>
-                        Professional training in frontend development,
-                        backend development, database systems,
-                        full-stack web development, and application
-                        development.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <section class="section contact-section" id="contact">
-
-            <div class="container contact-layout">
-
-                <div>
-
-                    <p class="eyebrow">05 / CONTACT</p>
-
-                    <h2>
-                        Let's discuss what we can build.
-                    </h2>
-
-                    <p class="contact-description">
-                        I welcome opportunities to connect with
-                        professionals, collaborate on projects,
-                        and explore software development opportunities.
-                    </p>
-
-                </div>
-
-                <div class="contact-links">
-
-                    <a href="mailto:ikechukwubonifacej@gmail.com">
-                        Email
-                    </a>
-
-                    <a href="https://github.com/ijboniface" target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/ikechukwu-jonathan-boniface/" target="_blank"
-                        rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer class="footer">
-
-        <div class="container footer-inner">
-
-            <span>
-                © <span id="year"></span> I.J. Boniface
-            </span>
-
-            <a href="#home">Back to top </a>
+          <p>
+            Alongside my studies, I teach Digital Technologies and English, preparing learning materials
+            and delivering lessons for secondary-school students. My administrative and financial services
+            experience strengthened my attention to detail, records management and process coordination.
+          </p>
+
+          <p>
+            I also work in creative writing and media as the founder of The Storysmith. My interests include
+            stage plays, feature screenplays and poetry for Nigerian and gospel-media audiences.
+          </p>
 
         </div>
 
-    </footer>
+      </div>
+
+    </section>
+
+    <section class="section container" id="skills">
+
+      <div class="section-heading">
+        <p class="eyebrow">02 / EXPERTISE</p>
+        <h2>Technical capabilities</h2>
+        <p class="lead">
+          Skills developed through academic study, practical projects and professional work.
+        </p>
+      </div>
+
+      <div class="skill-grid">
+
+        <article class="skill-card">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Frontend Development</h3>
+          <p>HTML5, CSS3, JavaScript, responsive layouts, DOM interaction and accessible interfaces.</p>
+        </article>
+
+        <article class="skill-card">
+          <i class="fa-solid fa-server"></i>
+          <h3>Backend Development</h3>
+          <p>Node.js, Express, server-side logic, routing and integration with data services.</p>
+        </article>
+
+        <article class="skill-card">
+          <i class="fa-solid fa-database"></i>
+          <h3>Database Development</h3>
+          <p>SQL, PostgreSQL, relational data concepts and database-driven applications.</p>
+        </article>
+
+        <article class="skill-card">
+          <i class="fa-solid fa-layer-group"></i>
+          <h3>Full-Stack Development</h3>
+          <p>Connecting frontend interfaces, backend functionality and database systems.</p>
+        </article>
+
+        <article class="skill-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Programming</h3>
+          <p>JavaScript, Python and C#, with an emphasis on problem-solving and maintainable code.</p>
+        </article>
+
+        <article class="skill-card">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>Development Tools</h3>
+          <p>Visual Studio Code, Git, GitHub, ESLint and command-line workflows.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="section dark" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2>Selected Projects & Websites</h2>
+          <p class="lead">
+            A selection of academic and practical work across web development, database applications,
+            film documentation and business-community platforms.
+          </p>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+
+            <div class="project-visual news">
+              <span>PROJECT 01</span>
+              <i class="fa-regular fa-newspaper"></i>
+              <strong>Daily News Reader</strong>
+            </div>
+
+            <div class="project-copy">
+              <p class="category">WEB APPLICATION</p>
+              <h3>Daily News Reader</h3>
+
+              <p>
+                A news application with a responsive interface and news-service integration.
+                Currently in development.
+              </p>
+
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript Modules</span>
+                <span>RapidAPI</span>
+                <span>ESLint</span>
+              </div>
+
+              <span class="status">● In development</span>
+            </div>
+
+          </article>
+
+          <article class="project-card">
+
+            <div class="project-visual sleep">
+              <span>PROJECT 02</span>
+              <i class="fa-solid fa-campground"></i>
+              <strong>Sleep Outside</strong>
+            </div>
+
+            <div class="project-copy">
+              <p class="category">FRONTEND DEVELOPMENT</p>
+              <h3>Sleep Outside</h3>
+
+              <p>
+                An e-commerce learning project featuring product presentation, modular JavaScript
+                and dynamic page functionality.
+              </p>
+
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>JSON</span>
+              </div>
+
+              <a class="project-link" href="https://sleep-outside-personal.onrender.com" target="_blank"
+                rel="noopener noreferrer">
+                View live project
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </article>
+
+          <article class="project-card">
+
+            <div class="project-visual cse">
+              <span>PROJECT 03</span>
+              <i class="fa-solid fa-database"></i>
+              <strong>CSE 340 Application</strong>
+            </div>
+
+            <div class="project-copy">
+              <p class="category">BACKEND & DATABASE</p>
+              <h3>Database-Driven Application</h3>
+
+              <p>
+                A coursework web application using structured data and database-backed functionality.
+              </p>
+
+              <div class="tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+                <span>SQL</span>
+              </div>
+
+              <a class="project-link" href="https://cse340-course-demo.onrender.com" target="_blank"
+                rel="noopener noreferrer">
+                View live project
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </article>
+
+          <article class="project-card">
+
+            <div class="project-visual">
+              <span>PROJECT 04</span>
+              <i class="fa-solid fa-film"></i>
+              <strong>African Film Directory</strong>
+            </div>
+
+            <div class="project-copy">
+              <p class="category">FILM & MEDIA DIRECTORY</p>
+              <h3>Gospelwood — African Film Directory</h3>
+
+              <p>
+                A curated directory documenting African Christian cinema, including films, filmmakers,
+                production communities and stories shaped by faith. The site also features film records,
+                regional perspectives and a film-submission pathway.
+              </p>
+
+              <a class="project-link" href="https://ijboniface.github.io/wdd231/final/" target="_blank"
+                rel="noopener noreferrer">
+                Visit live website
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </article>
+
+          <article class="project-card">
+
+            <div class="project-visual">
+              <span>PROJECT 05</span>
+              <i class="fa-solid fa-handshake"></i>
+              <strong>Ikorodu Chamber</strong>
+            </div>
+
+            <div class="project-copy">
+              <p class="category">COMMUNITY & BUSINESS WEBSITE</p>
+              <h3>Ikorodu Chamber of Commerce</h3>
+
+              <p>
+                A community-focused website designed to connect local businesses, encourage
+                collaboration and support sustainable growth through business information, events,
+                member spotlights and chamber membership.
+              </p>
+
+              <a class="project-link" href="https://ijboniface.github.io/wdd231/chamber/index.html" target="_blank"
+                rel="noopener noreferrer">
+                Visit live website
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section container" id="education">
+
+      <div class="section-heading">
+        <p class="eyebrow">04 / EDUCATION</p>
+        <h2>Academic Background & Qualifications</h2>
+      </div>
+
+      <div class="timeline">
+
+        <article>
+          <time>2025–Present · Expected 2027</time>
+          <div>
+            <h3>B.Sc. Software Development</h3>
+            <p class="institution">Brigham Young University–Idaho</p>
+            <p>Coursework: Programming, Web Development, Database Systems and Software Development.</p>
+          </div>
+        </article>
+
+        <article>
+          <time>2026</time>
+          <div>
+            <h3>Certificate in Web & Computer Programming</h3>
+            <p class="institution">Brigham Young University–Idaho</p>
+          </div>
+        </article>
+
+        <article>
+          <time>2023–2025</time>
+          <div>
+            <h3>HND, Office Technology & Management</h3>
+            <p class="institution">Federal Polytechnic, Kaura-Namoda</p>
+            <p class="award">
+              <i class="fa-solid fa-award"></i>
+              Best Graduating Student (Department)
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>2020–2022</time>
+          <div>
+            <h3>ND, Office Technology & Management</h3>
+            <p class="institution">Federal Polytechnic, Kaura-Namoda</p>
+            <p class="award">
+              <i class="fa-solid fa-award"></i>
+              Best Graduating Student (Department)
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>2023</time>
+          <div>
+            <h3>Certificate in Film & Television Productions</h3>
+            <p class="institution">KAP Film & Television Academy / National Film Institute</p>
+          </div>
+        </article>
+
+        <article>
+          <time>2025–2026</time>
+          <div>
+            <h3>PathwayConnect Certificate</h3>
+            <p class="institution">BYU-Pathway Worldwide</p>
+          </div>
+        </article>
+
+        <article>
+          <time>2017</time>
+          <div>
+            <h3>Certificate in Theology</h3>
+            <p class="institution">International Bible Training College (IBTC), Port Harcourt</p>
+          </div>
+        </article>
+
+        <article>
+          <time>2014</time>
+          <div>
+            <h3>Certificate in Computer Appreciation</h3>
+            <p class="institution">UNIBEN International ICT Centre</p>
+            <p class="award">
+              <i class="fa-solid fa-award"></i>
+              Distinction
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="section soft" id="experience">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
+          <h2>Work, Teaching & Service</h2>
+        </div>
+
+        <div class="experience-grid">
+
+          <article>
+            <time>Current</time>
+            <h3>Trainer</h3>
+            <p class="institution">Creative Education International (CrEdNigeria)</p>
+            <p>
+              Manage social media activities and provide creative training to support the organisation's
+              communication, content development and educational initiatives.
+            </p>
+          </article>
+
+          <article>
+            <time>2025–Present</time>
+            <h3>Digital Technologies & English Instructor</h3>
+            <p class="institution">Divine Glory College & Tunkem International College, Lagos</p>
+            <p>
+              Design and deliver ICT and English/Literature curricula for junior and senior secondary
+              students, including WAEC-aligned lesson notes and examinations.
+            </p>
+          </article>
+
+          <article>
+            <time>2021–2025</time>
+            <h3>Administrative & Financial Services Officer</h3>
+            <p class="institution">Integrity Cooperative Savings & Loans Society, Kaura-Namoda</p>
+            <p>
+              Managed member accounts, loan processing and financial records, and supported data entry,
+              document management and monthly reporting.
+            </p>
+          </article>
+
+          <article>
+            <time>2025–Present</time>
+            <h3>Founder</h3>
+            <p class="institution">The Storysmith — Creative Writing & Screenwriting</p>
+            <p>
+              Develop stage plays, feature screenplays and poetry for Nollywood, gospel drama and
+              Nigerian literary audiences.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section container" id="creative">
+
+      <div class="section-heading">
+        <p class="eyebrow">05 / CREATIVE WORK</p>
+        <h2>Writing for Stage, Screen & Page</h2>
+        <p class="lead">Selected authored works.</p>
+      </div>
+
+      <div class="creative-grid">
+
+        <article>
+          <span>
+            <i class="fa-solid fa-book-open"></i>
+            Poetry · 2025
+          </span>
+          <h3>Pulpit and Memory</h3>
+          <p>Poetry collection</p>
+        </article>
+
+        <article>
+          <span>
+            <i class="fa-solid fa-masks-theater"></i>
+            Play · 2023
+          </span>
+          <h3>The Subtle Serpent</h3>
+          <p>Stage play</p>
+        </article>
+
+        <article>
+          <span>
+            <i class="fa-solid fa-masks-theater"></i>
+            Play · 2023
+          </span>
+          <h3>Warfare</h3>
+          <p>Stage play</p>
+        </article>
+
+        <article>
+          <span>
+            <i class="fa-solid fa-masks-theater"></i>
+            Play · 2022
+          </span>
+          <h3>The Magi’s Tribute</h3>
+          <p>Stage play</p>
+        </article>
+
+      </div>
+
+      <div class="screenwriting">
+        <i class="fa-solid fa-film"></i>
+
+        <div>
+          <h3>Feature Screenplays</h3>
+          <p>
+            I also develop feature screenplays for film and television.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="section contact" id="contact">
+
+      <div class="container contact-layout">
+
+        <div>
+          <p class="eyebrow">06 / CONTACT</p>
+          <h2>Let’s connect and create something meaningful.</h2>
+
+          <p class="lead">
+            For software development opportunities, collaborations, teaching and creative-media enquiries,
+            reach me through any of these channels.
+          </p>
+        </div>
+
+        <div class="contact-list">
+
+          <a href="mailto:ikechukwubonifacej@gmail.com">
+            <span class="contact-icon email">
+              <i class="fa-solid fa-envelope"></i>
+            </span>
+
+            <span>
+              <b>Email</b>
+              <small>ikechukwubonifacej@gmail.com</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a href="https://wa.me/2348109051390" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </span>
+
+            <span>
+              <b>WhatsApp</b>
+              <small>+234 810 905 1390</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ikechukwu-jonathan-boniface/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon linkedin">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </span>
+
+            <span>
+              <b>LinkedIn</b>
+              <small>Professional profile</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a href="https://github.com/ijboniface" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon github">
+              <i class="fa-brands fa-github"></i>
+            </span>
+
+            <span>
+              <b>GitHub</b>
+              <small>github.com/ijboniface</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a href="https://www.facebook.com/ikechukwubonifacej" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </span>
+
+            <span>
+              <b>Facebook</b>
+              <small>Facebook profile</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/i.j.boniface" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </span>
+
+            <span>
+              <b>Instagram</b>
+              <small>@i.j.boniface</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <p>
+        © <span id="year"></span> Ikechukwu Jonathan Boniface. All rights reserved.
+      </p>
+
+      <a href="#home">Back to top ↑</a>
+
+    </div>
+
+  </footer>
 
 </body>
 
