@@ -36,6 +36,59 @@ if (toggle && links) {
   });
 }
 
+/* Active section navigation */
+
+const sectionLinks = document.querySelectorAll(
+  '.nav-links a[href^="#"]'
+);
+
+const brandLink = document.querySelector('.brand[href="#home"]');
+const homeSection = document.querySelector('#home');
+
+const trackedSections = Array.from(sectionLinks)
+  .map((link) => ({
+    link,
+    section: document.querySelector(link.getAttribute('href'))
+  }))
+  .filter((item) => item.section);
+
+if (brandLink && homeSection) {
+  trackedSections.push({
+    link: brandLink,
+    section: homeSection
+  });
+}
+
+if ('IntersectionObserver' in window && trackedSections.length) {
+  const sectionObserver = new IntersectionObserver((entries) => {
+    const visibleSections = entries
+      .filter((entry) => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+    if (!visibleSections.length) return;
+
+    const activeSection = visibleSections[0].target;
+
+    trackedSections.forEach(({ link, section }) => {
+      const isActive = section === activeSection;
+
+      link.classList.toggle('is-active', isActive);
+
+      if (isActive) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }, {
+    rootMargin: '-25% 0px -65% 0px',
+    threshold: 0
+  });
+
+  trackedSections.forEach(({ section }) => {
+    sectionObserver.observe(section);
+  });
+}
 const revealItems = document.querySelectorAll(
   '.section-heading, .copy, .skill-card, .project-card, .timeline article, .experience-grid article, .creative-grid article, .screenwriting, .contact-layout'
 );
