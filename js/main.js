@@ -69,6 +69,15 @@ if ('IntersectionObserver' in window && trackedSections.length) {
 
     const activeSection = visibleSections[0].target;
 
+    // Remove stale section fragments when the Home section becomes active.
+    if (activeSection.id === 'home' && window.location.hash) {
+      window.history.replaceState(
+        null,
+        '',
+        `${window.location.pathname}${window.location.search}`
+      );
+    }
+
     trackedSections.forEach(({ link, section }) => {
       const isActive = section === activeSection;
 
