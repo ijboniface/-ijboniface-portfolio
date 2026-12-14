@@ -1,8 +1,6 @@
 const toggle = document.querySelector('.menu-toggle');
 const links = document.querySelector('.nav-links');
 const year = document.querySelector('#year');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
 if (year) year.textContent = new Date().getFullYear();
 
 if (toggle && links) {
@@ -10,7 +8,7 @@ if (toggle && links) {
     links.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-label', 'Open navigation menu');
-    toggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    toggle.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="images/icons.svg#solid-bars"></use></svg>';
   };
 
   toggle.addEventListener('click', () => {
@@ -18,8 +16,8 @@ if (toggle && links) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
     toggle.innerHTML = open
-      ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
-      : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      ? '<svg class="icon" aria-hidden="true" focusable="false"><use href="images/icons.svg#solid-xmark"></use></svg>'
+      : '<svg class="icon" aria-hidden="true" focusable="false"><use href="images/icons.svg#solid-bars"></use></svg>';
   });
 
   links.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
@@ -31,12 +29,14 @@ if (toggle && links) {
     }
   });
 
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 760) closeMenu();
+  const desktopViewport = window.matchMedia('(min-width: 761px)');
+
+  desktopViewport.addEventListener('change', (event) => {
+    if (event.matches && links.classList.contains('open')) {
+      closeMenu();
+    }
   });
 }
-
-/* Active section navigation */
 
 const sectionLinks = document.querySelectorAll(
   '.nav-links a[href^="#"]'
@@ -69,7 +69,6 @@ if ('IntersectionObserver' in window && trackedSections.length) {
 
     const activeSection = visibleSections[0].target;
 
-    // Remove stale section fragments when the Home section becomes active.
     if (activeSection.id === 'home' && window.location.hash) {
       window.history.replaceState(
         null,
@@ -97,20 +96,4 @@ if ('IntersectionObserver' in window && trackedSections.length) {
   trackedSections.forEach(({ section }) => {
     sectionObserver.observe(section);
   });
-}
-const revealItems = document.querySelectorAll(
-  '.section-heading, .copy, .skill-card, .project-card, .timeline article, .experience-grid article, .creative-grid article, .screenwriting, .contact-layout'
-);
-
-if (!reducedMotion && 'IntersectionObserver' in window) {
-  revealItems.forEach((item) => item.classList.add('reveal'));
-  const observer = new IntersectionObserver((entries, currentObserver) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        currentObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
-  revealItems.forEach((item) => observer.observe(item));
 }
