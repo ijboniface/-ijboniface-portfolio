@@ -1,0 +1,326 @@
+﻿1. 𝐌𝐘 𝐏𝐄𝐑𝐒𝐏𝐄𝐂𝐓𝐈𝐕𝐄 𝐎𝐍 𝐓𝐇𝐄 𝐅𝐔𝐓𝐔𝐑𝐄 𝐎𝐅 𝐒𝐎𝐅𝐓𝐖𝐀𝐑𝐄 𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐌𝐄𝐍𝐓
+
+I believe the future of software development will be shaped by two major forces: artificial intelligence and human problem-solving.
+
+AI is already changing how developers write code, test applications, find errors and complete tasks. I expect these tools to become even more useful in the coming years.
+
+However, I don't believe AI will make learning software development less important. If anything, developers will need a better understanding of how technology works so they can use AI tools wisely, check their output and build solutions that actually solve problems.
+
+I also see opportunities for developers who are willing to keep learning, adapt to new tools and understand the needs of the people using the software.
+
+One challenge will be keeping up with rapid changes without becoming too dependent on tools. Knowing how to use AI is useful, but knowing what to build, why it matters and how to make it work well is just as important.
+
+My view is simple: the future will not only belong to people who can write code. It will also belong to people who can think critically, solve problems, learn continuously and use technology with purpose.
+
+As an emerging software developer, I want to keep building these skills and remain open to what the future brings.
+
+𝓦𝓱𝓪𝓽 𝓬𝓱𝓪𝓷𝓰𝓮 𝓭𝓸 𝔂𝓸𝓾 𝓽𝓱𝓲𝓷𝓴 𝔀𝓲𝓵𝓵 𝓱𝓪𝓿𝓮 𝓽𝓱𝓮 𝓫𝓲𝓰𝓰𝓮𝓼𝓽 𝓲𝓶𝓹𝓪𝓬𝓽 𝓸𝓷 𝓼𝓸𝓯𝓽𝔀𝓪𝓻𝓮 𝓭𝓮𝓿𝓮𝓵𝓸𝓹𝓶𝓮𝓷𝓽 𝓲𝓷 𝓽𝓱𝓮 𝓷𝓮𝔁𝓽 𝓯𝓲𝓿𝓮 𝔂𝓮𝓪𝓻𝓼?
+2. 𝐔𝐍𝐏𝐎𝐏𝐔𝐋𝐀𝐑 𝐎𝐏𝐈𝐍𝐈𝐎𝐍: 𝐀 𝐂𝐄𝐑𝐓𝐈𝐅𝐈𝐂𝐀𝐓𝐄 𝐃𝐎𝐄𝐒 𝐍𝐎𝐓 𝐀𝐔𝐓𝐎𝐌𝐀𝐓𝐈𝐂𝐀𝐋𝐋𝐘 𝐌𝐀𝐊𝐄 𝐘𝐎𝐔 𝐒𝐊𝐈𝐋𝐋𝐄𝐃
+
+I believe we sometimes place too much value on certificates and too little on practical skills.
+
+There is nothing wrong with earning a degree or completing a course. Education is important. But having a certificate does not always mean you can apply what you have learnt.
+
+In technology, for example, knowing the theory is good, but being able to build a website, work with databases, solve problems and fix errors is equally important.
+
+I would rather see someone who can demonstrate their skills through real projects than someone who only lists qualifications without showing what they can do.
+
+This is one reason I believe in learning by doing. Every project I build gives me a chance to test my knowledge, learn from mistakes and improve.
+
+My point is simple: 𝓓𝓸𝓷'𝓽 𝓳𝓾𝓼𝓽 𝓬𝓸𝓵𝓵𝓮𝓬𝓽 𝓬𝓮𝓻𝓽𝓲𝓯𝓲𝓬𝓪𝓽𝓮𝓼, 𝓫𝓾𝓲𝓵𝓭 𝓼𝓴𝓲𝓵𝓵𝓼, 𝓰𝓪𝓲𝓷 𝓮𝔁𝓹𝓮𝓻𝓲𝓮𝓷𝓬𝓮 𝓪𝓷𝓭 𝓱𝓪𝓿𝓮 𝓼𝓸𝓶𝓮𝓽𝓱𝓲𝓷𝓰 𝓽𝓸 𝓼𝓱𝓸𝔀 𝓯𝓸𝓻 𝔀𝓱𝓪𝓽 𝔂𝓸𝓾 𝓴𝓷𝓸𝔀.
+
+Do you agree, or do you think certificates matter more than practical skills?
+
+3. 𝐓𝐇𝐑𝐄𝐄 𝐓𝐇𝐈𝐍𝐆𝐒 𝐈 𝐇𝐀𝐕𝐄 𝐋𝐄𝐀𝐑𝐍𝐓 𝐎𝐍 𝐌𝐘 𝐓𝐄𝐂𝐇 𝐉𝐎𝐔𝐑𝐍𝐄𝐘
+
+As I grow in software development, I have come to understand that becoming a good developer goes beyond knowing how to write code.
+
+Here are three lessons that have shaped my journey:
+
+1. 𝐔𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐫𝐨𝐛𝐥𝐞𝐦 𝐜𝐨𝐦𝐞𝐬 𝐛𝐞𝐟𝐨𝐫𝐞 𝐰𝐫𝐢𝐭𝐢𝐧𝐠 𝐜𝐨𝐝𝐞
+
+Before building anything, it is important to understand what needs to be solved. Good solutions start with a clear understanding of the problem.
+
+2. 𝐌𝐢𝐬𝐭𝐚𝐤𝐞𝐬 𝐚𝐫𝐞 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬
+
+Errors are normal in software development. What matters is the ability to find them, understand why they happen and fix them.
+
+3. 𝐁𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐫𝐞𝐚𝐥 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐦𝐚𝐤𝐞𝐬 𝐚 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐜𝐞
+
+Reading and watching tutorials are helpful, but putting knowledge into practice is where real growth happens. Every project teaches something new.
+
+𝐖𝐇𝐀𝐓 𝐈 𝐁𝐑𝐈𝐍𝐆 𝐓𝐎 𝐓𝐇𝐄 𝐓𝐀𝐁𝐋𝐄
+
+As someone who has practical experience in building web applications, working with databases and solving technical problems, I enjoy turning ideas into useful digital solutions.
+
+My areas of interest and skills include web development, frontend development, backend development and database management.
+
+I am always open to learning, sharing ideas and connecting with people in the tech space.
+
+
+My philosophy is simple:
+
+'𝓓𝓸 𝔀𝓱𝓪𝓽 𝔂𝓸𝓾 𝓪𝓻𝓮 𝓰𝓸𝓸𝓭 𝓪𝓽, 𝓪𝓷𝓭 𝓫𝓮 𝓰𝓸𝓸𝓭 𝓪𝓽 𝔀𝓱𝓪𝓽 𝔂𝓸𝓾 𝓭𝓸!'
+
+What are three lessons your professional journey has taught you?
+4. 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐓𝐇𝐀𝐓 𝐌𝐀𝐃𝐄 𝐀 𝐃𝐈𝐅𝐅𝐄𝐑𝐄𝐍𝐂𝐄
+
+One thing I learnt that genuinely changed the way I approach software development was the importance of problem-solving.
+
+Through my software development programme, I began to understand that writing code is not just about making things work. It is about understanding problems and finding the right solutions.
+
+Before then, I often focused on getting the code right. But as I worked on real projects, I learnt to pay more attention to how things work, why errors occur and how to fix them.
+
+I have applied this lesson while building projects such as my Daily News Reader and database-driven application.
+
+Today, I approach challenges with more patience. Rather than rushing to write code, I take time to understand the problem first.
+
+One lesson that has stayed with me is this: 𝓓𝓸𝓷'𝓽 𝓳𝓾𝓼𝓽 𝓵𝓮𝓪𝓻𝓷 𝓱𝓸𝔀 𝓽𝓸 𝔀𝓻𝓲𝓽𝓮 𝓬𝓸𝓭𝓮. 𝓛𝓮𝓪𝓻𝓷 𝓱𝓸𝔀 𝓽𝓸 𝓽𝓱𝓲𝓷𝓴, 𝓼𝓸𝓵𝓿𝓮 𝓹𝓻𝓸𝓫𝓵𝓮𝓶𝓼 𝓪𝓷𝓭 𝓫𝓾𝓲𝓵𝓭 𝓾𝓼𝓮𝓯𝓾𝓵 𝓼𝓸𝓵𝓾𝓽𝓲𝓸𝓷𝓼.
+
+What is one lesson that has changed the way you approach your work?
+5. 𝐀 𝐂𝐇𝐀𝐋𝐋𝐄𝐍𝐆𝐄 𝐈 𝐅𝐀𝐂𝐄𝐃 𝐀𝐍𝐃 𝐇𝐎𝐖 𝐈 𝐑𝐄𝐒𝐏𝐎𝐍𝐃𝐄𝐃
+
+There was a time I faced a challenge while testing my application.
+
+While improving my Daily News Reader app, I faced a challenge with its security and performance.
+
+During testing with Lighthouse, I discovered issues with security headers, third-party cookies and page loading speed.
+
+At first, I had to understand what these issues meant and how to fix them without breaking the features that were already working.
+
+I decided to investigate the issues one at a time, review the app's code, test security settings and check how external resources affected the app.
+
+One important step was adding a Content Security Policy in Report-Only mode to check for possible issues before enforcing stricter rules. I also tested the app to make sure its features still worked.
+
+The experience taught me that building an app is not just about making it work. It is also about making it secure, fast and reliable.
+
+I have learnt that every challenge is an opportunity to become a better developer.
+
+What challenge has taught you an important lesson in your career?
+6. 𝐃𝐄𝐁𝐔𝐆𝐆𝐈𝐍𝐆: 𝐔𝐍𝐃𝐄𝐑𝐒𝐓𝐀𝐍𝐃 𝐁𝐄𝐅𝐎𝐑𝐄 𝐘𝐎𝐔 𝐅𝐈𝐗
+
+One habit I am developing as a Software Developer is learning to understand a problem before attempting to solve it.
+
+When something goes wrong in an application, it is tempting to jump straight into the code and start making changes. However, experience is teaching me that effective debugging requires investigation, patience and logical thinking.
+
+While working on my 𝐃𝐚𝐢𝐥𝐲 𝐍𝐞𝐰𝐬 𝐑𝐞𝐚𝐝𝐞𝐫 app, I have had opportunities to investigate application behaviour, examine browser console messages, inspect resource loading and improve performance.
+
+𝐀 𝐥𝐢𝐭𝐭𝐥𝐞 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭
+
+The Daily News Reader is a web-based news application that allows users to explore top headlines, browse news by topic and search for news stories. It integrates a news API through an Express backend to deliver news content through a functional user interface.
+
+Working on this project has reinforced a few important lessons:
+
+√ Understand and reproduce a problem before attempting a fix.
+√ Investigate error messages rather than making assumptions.
+√ Avoid unnecessary code changes.
+√ Test solutions to ensure existing functionality remains intact.
+√ Learn from every debugging experience.
+
+As I continue my Software Development studies at Brigham Young University–Idaho through BYU-Pathway Worldwide, I am discovering that becoming a competent developer involves much more than writing code. It requires patience, analytical thinking and the ability to solve problems systematically.
+
+My takeaway is simple: 𝓓𝓸𝓷'𝓽 𝓻𝓾𝓼𝓱 𝓽𝓸 𝓬𝓱𝓪𝓷𝓰𝓮 𝓽𝓱𝓮 𝓬𝓸𝓭𝓮. 𝓕𝓲𝓻𝓼𝓽, 𝓾𝓷𝓭𝓮𝓻𝓼𝓽𝓪𝓷𝓭 𝔀𝓱𝓪𝓽 𝓽𝓱𝓮 𝓬𝓸𝓭𝓮 𝓲𝓼 𝓽𝓮𝓵𝓵𝓲𝓷𝓰 𝔂𝓸𝓾.
+
+Sometimes, the most important skill in software development is not how quickly you write code, but how effectively you investigate, reason and solve problems.
+
+What is one debugging lesson that has made you a better developer?
+7. 𝐌𝐘𝐓𝐇 𝐎𝐑 𝐑𝐄𝐀𝐋𝐈𝐓𝐘: 𝐖𝐈𝐋𝐋 𝐀𝐈 𝐑𝐄𝐏𝐋𝐀𝐂𝐄 𝐒𝐎𝐅𝐓𝐖𝐀𝐑𝐄 𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑𝐒?
+
+One misconception I increasingly encounter in the technology space is the belief that Artificial Intelligence will eventually make Software Developers irrelevant because anyone can now use AI tools to build websites and applications.
+
+With the growing popularity of AI-assisted development and what is commonly called vibe coding, it is understandable why some people hold this view.
+
+Today, someone with little or no programming experience can describe an idea to an AI tool, generate code and produce a website or even a functional application within a relatively short time.
+
+That is impressive. I appreciate the possibilities AI is creating, and I believe it is an incredibly useful tool for improving productivity and making technology more accessible.
+
+However, I think we need to look beyond the ability to generate code.
+
+The question is not simply whether AI can build an application. The more important question is whether the person using it understands what is being built, how it works, how secure it is and how it will be maintained.
+
+Imagine a company entrusting its customer database, financial transactions, business operations or sensitive information to an application developed by someone who cannot independently understand or evaluate the code generated by an AI tool.
+
+Who takes responsibility when a security vulnerability is introduced?
+
+Who identifies the problem when the application fails?
+
+Who understands the architecture well enough to maintain, scale or improve the system?
+
+Who ensures that users' data is properly protected?
+
+These are not minor considerations. They are fundamental responsibilities in professional software development.
+
+AI can generate code, but generating code and engineering a reliable software solution are not necessarily the same thing.
+
+A professional Software Developer must understand programming fundamentals, application architecture, databases, APIs, security, testing, debugging and other essential aspects of software engineering.
+
+More importantly, developers must be able to critically examine AI-generated output rather than blindly trust everything a tool produces.
+
+I am not arguing against vibe coding or the use of AI in software development. In fact, I believe developers who understand how to use AI effectively have an advantage. These tools can accelerate development, simplify repetitive tasks, support research and help developers explore solutions more efficiently.
+
+But AI should strengthen technical competence, not become a substitute for understanding.
+
+As someone studying Software Development at Brigham Young University–Idaho through BYU-Pathway Worldwide, I am learning that building software involves much more than making something that looks good or works during a demonstration.
+
+It requires understanding the underlying processes, identifying potential weaknesses, solving problems, testing functionality and taking responsibility for the quality of the final product.
+
+My position is simple:
+
+AI may change how software developers work, but the ability to understand, evaluate, secure and maintain software remains essential.
+
+The future may belong to developers who know how to combine technical knowledge with AI tools, not necessarily those who depend entirely on AI without understanding the technology behind their applications.
+
+So, rather than asking whether AI will replace Software Developers, perhaps we should ask a more important question:
+
+𝓘𝓷 𝓪 𝔀𝓸𝓻𝓵𝓭 𝔀𝓱𝓮𝓻𝓮 𝓪𝓵𝓶𝓸𝓼𝓽 𝓪𝓷𝔂𝓸𝓷𝓮 𝓬𝓪𝓷 𝓰𝓮𝓷𝓮𝓻𝓪𝓽𝓮 𝓬𝓸𝓭𝓮 𝔀𝓲𝓽𝓱 𝓐𝓘, 𝔀𝓱𝓸 𝔀𝓲𝓵𝓵 𝓱𝓪𝓿𝓮 𝓽𝓱𝓮 𝓴𝓷𝓸𝔀𝓵𝓮𝓭𝓰𝓮 𝓪𝓷𝓭 𝓹𝓻𝓸𝓯𝓮𝓼𝓼𝓲𝓸𝓷𝓪𝓵 𝓬𝓸𝓶𝓹𝓮𝓽𝓮𝓷𝓬𝓮 𝓽𝓸 𝓭𝓮𝓽𝓮𝓻𝓶𝓲𝓷𝓮 𝔀𝓱𝓮𝓽𝓱𝓮𝓻 𝓽𝓱𝓪𝓽 𝓬𝓸𝓭𝓮 𝓲𝓼 𝓪𝓬𝓽𝓾𝓪𝓵𝓵𝔂 𝓼𝓪𝓯𝓮, 𝓻𝓮𝓵𝓲𝓪𝓫𝓵𝓮 𝓪𝓷𝓭 𝓯𝓲𝓽 𝓯𝓸𝓻 𝓹𝓾𝓻𝓹𝓸𝓼𝓮?
+
+That is a conversation worth having.
+8. 𝐁𝐑𝐈𝐃𝐆𝐈𝐍𝐆 𝐓𝐇𝐄 𝐆𝐀𝐏 𝐁𝐄𝐓𝐖𝐄𝐄𝐍 𝐋𝐄𝐀𝐑𝐍𝐈𝐍𝐆 𝐓𝐄𝐂𝐇𝐍𝐎𝐋𝐎𝐆𝐘 𝐀𝐍𝐃 𝐒𝐎𝐋𝐕𝐈𝐍𝐆 𝐑𝐄𝐀𝐋-𝐖𝐎𝐑𝐋𝐃 𝐏𝐑𝐎𝐁𝐋𝐄𝐌𝐒
+
+One problem I have become increasingly interested in addressing is the gap between learning technology and applying that knowledge to solve practical, real-world problems.
+
+As someone currently studying Software Development, I have come to understand that learning programming languages, frameworks and development concepts is only one part of becoming a competent developer. The real challenge is knowing how to bring those skills together to create solutions that address actual needs.
+
+Interestingly, my learning experience at Brigham Young University–Idaho through BYU-Pathway Worldwide has given me a deeper appreciation of this.
+
+One of the things I particularly love about the programme is its hands-on, practical-intensive approach to learning. We are not simply introduced to concepts and expected to memorise them. We are challenged to apply what we learn through practical assignments, projects and real development tasks.
+
+And believe me, it is demanding!
+
+Currently, I am working on a website development project, and the experience has been both challenging and rewarding. Yesterday, I spent approximately 13 hours working on the project, trying to get different aspects of it working as expected.
+
+It was one of those experiences that reminded me that building software involves much more than writing a few lines of code. It requires research, planning, critical thinking, testing, debugging, patience and the ability to keep exploring when things do not work as expected.
+
+The workload has been intense, and I am currently feeling unwell. It has also reminded me that while commitment and persistence are important, knowing when to rest is equally necessary.
+
+Despite the demands, I genuinely enjoy the practical experience I am gaining. Every challenge exposes me to something new, helps me understand the development process better and gives me an opportunity to apply what I have learned.
+
+𝐓𝐡𝐢𝐬 𝐛𝐫𝐢𝐧𝐠𝐬 𝐦𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐫𝐨𝐛𝐥𝐞𝐦 𝐈 𝐜𝐚𝐫𝐞 𝐚𝐛𝐨𝐮𝐭 𝐬𝐨𝐥𝐯𝐢𝐧𝐠.
+
+I believe there is a need to bridge the gap between technology education and practical problem-solving.
+
+Aspiring developers and technology students need more than theoretical knowledge. They need opportunities to work on meaningful projects, encounter real development challenges, make mistakes, troubleshoot problems and learn how to turn ideas into functional solutions.
+
+This is important because there is a significant difference between understanding a programming concept during a lesson and applying it independently when building an application.
+
+Sometimes, you understand the theory but struggle to determine where to begin. At other times, you know what you want to achieve but encounter technical difficulties while trying to implement it.
+
+I believe technology education should prepare learners for these realities.
+
+𝐖𝐡𝐚𝐭 𝐝𝐨 𝐈 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐜𝐚𝐧 𝐛𝐞 𝐝𝐨𝐧𝐞 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭𝐥𝐲?
+
+I believe we need to place greater emphasis on practical learning.
+
+Students and aspiring developers should be encouraged to:
+
+Work on projects that address identifiable problems rather than focus only on completing exercises.
+
+√ Understand the problem before choosing the technology to solve it.
+
+√ Practise debugging and learn from errors instead of becoming discouraged by them.
+
+√ Collaborate, seek feedback and learn from more experienced developers.
+
+√ Document their work and build portfolios that demonstrate what they can actually do.
+
+My experience at BYU–Idaho through BYU-Pathway has strengthened my belief in the value of this approach. Although the training is tedious and demanding at times, I appreciate the opportunity to learn by doing. It is helping me move beyond simply knowing what a technology does to understanding how to use it.
+
+𝐇𝐨𝐰 𝐝𝐨 𝐈 𝐡𝐨𝐩𝐞 𝐭𝐨 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐞?
+
+My goal is not simply to become someone who knows how to write code. I want to develop the ability to understand people's needs and build useful, functional and accessible digital solutions.
+
+I believe technology becomes more valuable when it addresses a genuine problem and makes something easier, better or more efficient for the people who use it.
+
+I may still be learning, but I am intentional about developing the skills and mindset required to contribute meaningfully.
+
+𝓞𝓷𝓮 𝓽𝓱𝓲𝓷𝓰 𝓘 𝓼𝓽𝓻𝓸𝓷𝓰𝓵𝔂 𝓫𝓮𝓵𝓲𝓮𝓿𝓮 𝓲𝓼 𝓽𝓱𝓪𝓽 𝓽𝓱𝓮 𝓹𝓾𝓻𝓹𝓸𝓼𝓮 𝓸𝓯 𝓵𝓮𝓪𝓻𝓷𝓲𝓷𝓰 𝓽𝓮𝓬𝓱𝓷𝓸𝓵𝓸𝓰𝔂 𝓼𝓱𝓸𝓾𝓵𝓭 𝓷𝓸𝓽 𝓮𝓷𝓭 𝔀𝓲𝓽𝓱 𝓴𝓷𝓸𝔀𝓲𝓷𝓰 𝓱𝓸𝔀 𝓽𝓸 𝓾𝓼𝓮 𝓲𝓽. 𝓘𝓽 𝓼𝓱𝓸𝓾𝓵𝓭 𝓮𝔁𝓽𝓮𝓷𝓭 𝓽𝓸 𝓾𝓷𝓭𝓮𝓻𝓼𝓽𝓪𝓷𝓭𝓲𝓷𝓰 𝓱𝓸𝔀 𝓽𝓸 𝓾𝓼𝓮 𝓲𝓽 𝓽𝓸 𝓶𝓪𝓴𝓮 𝓪 𝓭𝓲𝓯𝓯𝓮𝓻𝓮𝓷𝓬𝓮.
+
+That is the kind of professional Software Developer I am working towards becoming.
+9. 𝐀 𝐋𝐄𝐒𝐒𝐎𝐍 𝐈 𝐖𝐈𝐒𝐇 𝐈 𝐇𝐀𝐃 𝐋𝐄𝐀𝐑𝐍𝐓 𝐄𝐀𝐑𝐋𝐈𝐄𝐑: 𝐀𝐂𝐀𝐃𝐄𝐌𝐈𝐂 𝐄𝐗𝐂𝐄𝐋𝐋𝐄𝐍𝐂𝐄 𝐈𝐒 𝐎𝐍𝐋𝐘 𝐏𝐀𝐑𝐓 𝐎𝐅 𝐓𝐇𝐄 𝐉𝐎𝐔𝐑𝐍𝐄𝐘
+
+If there is one thing I wish I had understood earlier in my academic and professional journey, it is that academic excellence, as important as it is, does not automatically translate into professional success.
+
+I learnt this through experience.
+
+Throughout my academic journey, I was very intentional about doing well. I worked hard, remained committed to my studies and consistently pushed myself to achieve excellent results.
+
+At the Federal Polytechnic, Kaura-Namoda, I completed both my National Diploma and Higher National Diploma in Office Technology and Management, graduating as the department's best student at both levels.
+
+Naturally, I had high expectations for what would come next. I believed that my academic achievements would open doors to the professional opportunities I had worked so hard to prepare for.
+
+However, reality did not unfold exactly as I had imagined.
+
+After graduation, I discovered that having excellent academic records did not automatically guarantee the opportunities I expected. I had to navigate the realities of the job market, explore available options and reconsider how I wanted to build my career.
+
+It was not an easy realisation, especially when you have invested so much time and effort in achieving something.
+
+But with time, I began to understand something important: 𝓫𝓮𝓲𝓷𝓰 𝓪𝓬𝓪𝓭𝓮𝓶𝓲𝓬𝓪𝓵𝓵𝔂 𝓺𝓾𝓪𝓵𝓲𝓯𝓲𝓮𝓭 𝓪𝓷𝓭 𝓫𝓮𝓲𝓷𝓰 𝓹𝓻𝓸𝓯𝓮𝓼𝓼𝓲𝓸𝓷𝓪𝓵𝓵𝔂 𝓹𝓻𝓮𝓹𝓪𝓻𝓮𝓭 𝓪𝓻𝓮 𝓻𝓮𝓵𝓪𝓽𝓮𝓭, 𝓫𝓾𝓽 𝓽𝓱𝓮𝔂 𝓪𝓻𝓮 𝓷𝓸𝓽 𝓮𝔁𝓪𝓬𝓽𝓵𝔂 𝓽𝓱𝓮 𝓼𝓪𝓶𝓮 𝓽𝓱𝓲𝓷𝓰.
+
+Academic excellence gives you a foundation. However, professional growth also requires practical skills, relevant experience, problem-solving abilities, adaptability, continuous learning and the ability to demonstrate what you can actually do.
+
+This understanding influenced some of the decisions I made afterwards.
+
+Rather than limiting myself to my existing qualification, I became more intentional about acquiring additional knowledge and exploring other professional opportunities. That decision eventually contributed to my transition into Software Development, where I am currently building both theoretical knowledge and practical experience.
+
+Today, as I work towards earning my Bachelor of Science degree in Software Development from Brigham Young University–Idaho in 2027, I approach learning differently.
+
+I am no longer interested in acquiring qualifications alone. I want to understand what I am learning, apply it to practical problems, build useful solutions and develop the competence required to contribute meaningfully in a professional environment.
+
+𝐖𝐡𝐚𝐭 𝐰𝐨𝐮𝐥𝐝 𝐈 𝐭𝐞𝐥𝐥 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐣𝐮𝐬𝐭 𝐬𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐚𝐜𝐚𝐝𝐞𝐦𝐢𝐜 𝐨𝐫 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐣𝐨𝐮𝐫𝐧𝐞𝐲?
+
+Take your studies seriously. Work hard for excellent results. But do not allow your grades or certificates to become the only evidence of your growth.
+
+Develop practical skills. Seek opportunities to gain experience. Work on projects. Learn from people who have walked the path ahead of you. Build relationships, remain curious and be willing to learn beyond the classroom.
+
+Most importantly, do not wait until graduation before thinking about how you intend to apply what you have learned.
+
+I still value academic excellence, and I remain committed to it. But I now understand that education should not end with earning a qualification. It should equip us with the knowledge, skills and capacity to make meaningful contributions.
+
+The lesson I wish I had learnt earlier is simple: 𝓓𝓸𝓷'𝓽 𝓳𝓾𝓼𝓽 𝓹𝓻𝓮𝓹𝓪𝓻𝓮 𝓽𝓸 𝓰𝓻𝓪𝓭𝓾𝓪𝓽𝓮. 𝓟𝓻𝓮𝓹𝓪𝓻𝓮 𝓽𝓸 𝓬𝓸𝓷𝓽𝓻𝓲𝓫𝓾𝓽𝓮.
+
+That is a lesson I continue to apply as I grow academically, professionally and personally.
+10. 𝐏𝐑𝐎𝐁𝐋𝐄𝐌-𝐒𝐎𝐋𝐕𝐈𝐍𝐆: 𝐀 𝐒𝐊𝐈𝐋𝐋 𝐓𝐇𝐀𝐓 𝐂𝐎𝐍𝐓𝐈𝐍𝐔𝐄𝐒 𝐓𝐎 𝐒𝐇𝐀𝐏𝐄 𝐌𝐘 𝐏𝐑𝐎𝐅𝐄𝐒𝐒𝐈𝐎𝐍𝐀𝐋 𝐉𝐎𝐔𝐑𝐍𝐄𝐘
+
+One skill that has played a significant role in my academic, personal and professional journey is problem-solving.
+
+I did not develop this skill overnight. It has grown through years of learning, taking responsibility, facing unexpected situations and finding ways to move forward when things do not go as planned.
+
+Looking back, I can identify several experiences that have shaped this ability.
+
+My academic journey did not follow the career path I initially imagined. I started with a strong interest in the Arts, particularly Literature and Theatre Arts. I had plans to study Theatre Arts at the University of Ibadan and later considered Civil Law. However, despite several attempts, those plans did not materialise.
+
+Eventually, I found myself studying Office Technology and Management at the Federal Polytechnic, Kaura-Namoda. Rather than allow the change in direction to discourage me, I embraced the opportunity, worked hard and graduated as the department's best student at both ND and HND levels.
+
+That experience taught me that challenges do not always require us to abandon our goals. Sometimes, they require us to examine our circumstances, consider other possibilities and make the best of the opportunities available.
+
+My professional experience also contributed to developing this skill. While studying, I worked with an organisation on a part-time, hybrid basis, handling internal auditing responsibilities and assisting with secretarial duties. These responsibilities required attention to detail, careful analysis, sound judgement and the ability to approach tasks systematically.
+
+Today, I am applying and strengthening this skill through my Software Development studies at Brigham Young University–Idaho.
+
+Anyone learning software development understands that getting a programme to work is not always straightforward. Sometimes, a single error can prevent an entire application from functioning as expected. At other times, a solution that seems right initially may not produce the desired result.
+
+I have experienced these moments.
+
+There have been times when I spent hours trying to identify an error, understand a technical concept or figure out why a particular functionality was not working. Sometimes, I had to revisit my code, examine my approach and start parts of the process again.
+
+One important lesson I have learned is that solving a problem requires more than simply trying different things until something works. It requires understanding the problem, identifying its possible causes, researching, testing solutions and learning from the outcome.
+
+I am gradually developing the habit of breaking complex problems into smaller, manageable tasks rather than becoming overwhelmed by the entire challenge.
+
+Through my practical projects, I have also had opportunities to work with frontend and backend technologies, databases, APIs and application development. Each experience has strengthened my ability to think critically, investigate issues and work towards practical solutions.
+
+Of course, I am still learning. There is so much more to understand, and I encounter new challenges regularly. But I have become more patient with the learning process and more willing to explore alternative approaches when my first attempt does not work.
+
+𝐖𝐡𝐚𝐭 𝐝𝐨 𝐈 𝐛𝐫𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐭𝐚𝐛𝐥𝐞?
+
+I bring a thoughtful approach to challenges, attention to detail, critical thinking, persistence and a willingness to learn.
+
+I do not assume that every problem has an immediate answer. I believe in taking time to understand situations, examining available information and working towards solutions that address the actual problem.
+
+I also understand the importance of teamwork, learning from others and being open to better ways of doing things.
+
+My journey has taught me that professional competence is not simply about knowing how to perform a task. It is also about knowing what to do when things go wrong and having the determination to find a way forward.
+
+𝓕𝓸𝓻 𝓶𝓮, 𝓹𝓻𝓸𝓫𝓵𝓮𝓶-𝓼𝓸𝓵𝓿𝓲𝓶𝓰 𝓲𝓼 𝓶𝓸𝓻𝓮 𝓽𝓱𝓪𝓷 𝓪 𝓽𝓮𝓬𝓱𝓷𝓲𝓬𝓪𝓵 𝓼𝓴𝓲𝓵𝓵. 𝓘𝓽 𝓲𝓼 𝓪 𝓶𝓲𝓷𝓭𝓼𝓮𝓽 𝓽𝓱𝓪𝓽 𝓲𝓷𝓯𝓵𝓾𝓮𝓷𝓬𝓮𝓼 𝓱𝓸𝔀 𝓘 𝓪𝓹𝓹𝓻𝓸𝓪𝓬𝓱 𝓻𝓮𝓼𝓹𝓸𝓷𝓼𝓲𝓫𝓲𝓵𝓲𝓽𝓲𝓮𝓼, 𝓸𝓿𝓮𝓻𝓬𝓸𝓶𝓮 𝓬𝓱𝓪𝓵𝓵𝓮𝓷𝓰𝓮𝓼 𝓪𝓷𝓭 𝓻𝓮𝓼𝓹𝓸𝓷𝓭 𝓽𝓸 𝓸𝓹𝓹𝓸𝓻𝓽𝓾𝓷𝓲𝓽𝓲𝓮𝓼 𝓯𝓸𝓻 𝓰𝓻𝓸𝔀𝓽𝓱.
+
+It is a skill I continue to develop, and one I hope to bring meaningfully into every team, organisation and project I become part of.

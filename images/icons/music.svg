@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="color:#80d5d0" class="symbol-icon" viewBox="0 0 64 64" fill="none">
+    <path d="M8 19h48M8 27h48M8 35h48M8 43h48M8 51h48" stroke="currentColor" stroke-width="1.3" opacity=".4"/>
+    <path d="M20 15v23a5 5 0 1 1-4-5V15l22-5v21a5 5 0 1 1-4-5V13l-14 3Z" fill="currentColor"/>
+    <path d="M44 22v19a4 4 0 1 1-4-4V22l12-3v17a4 4 0 1 1-4-4V21l-4 1Z" fill="currentColor" opacity=".75"/>
+  </svg>
