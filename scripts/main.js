@@ -98,8 +98,14 @@ function setActiveNavigation(sectionId, updateAddress) {
     }
   });
 
+  var articleHashActive =
+    /^#writing-(?:article-\d+|featured-article)$/.test(
+      window.location.hash
+    );
+
   if (
     updateAddress &&
+    !articleHashActive &&
     window.location.hash !== '#' + sectionId
   ) {
     window.history.replaceState(
@@ -123,6 +129,11 @@ function syncNavigationFromAddress() {
     })
   ) {
     setActiveNavigation(sectionId, false);
+  }
+
+  if (/^writing-(?:article-\d+|featured-article)$/.test(sectionId)) {
+    setActiveNavigation('writing', false);
+    openWritingArticleFromAddress();
   }
 }
 
@@ -228,32 +239,76 @@ function initializeWritingPublicationControls() {
     '.writing-entry.writing-publication'
   );
 
-  function getArticleText(article) {
-    var title = article.querySelector('h3');
+  function getArticleBodyText(article) {
     var content = article.querySelector('.writing-content');
 
-    return (
-      (title ? title.textContent.trim() + '\n\n' : '') +
-      (content ? content.innerText.trim() : '')
-    );
+    if (!content) return '';
+
+    var clone = content.cloneNode(true);
+
+    clone.hidden = false;
+    clone.removeAttribute('hidden');
+
+    var temporary = document.createElement('div');
+
+    temporary.style.position = 'fixed';
+    temporary.style.left = '-100000px';
+    temporary.style.top = '0';
+    temporary.style.width = '800px';
+    temporary.style.visibility = 'visible';
+
+    clone.style.setProperty('display', 'block', 'important');
+    clone.style.setProperty('visibility', 'visible', 'important');
+
+    temporary.appendChild(clone);
+    document.body.appendChild(temporary);
+
+    var result = (clone.innerText || '').trim();
+
+    if (!result) {
+      result = (clone.textContent || '').trim();
+    }
+
+    temporary.remove();
+
+    return result;
   }
 
   function getArticleUrl(article) {
-    if (!article.id) {
-      var title = article.querySelector('h3');
+    return window.location.href.split('#')[0] +
+      '#' + encodeURIComponent(article.id);
+  }
 
-      var slug = title
-        ? title.textContent.trim().toLowerCase()
-            .replace(/[^a-z0-9]+/g, '-')
-            .replace(/^-|-$/g, '')
-        : 'article';
+  function getArticleText(article) {
+    var title = article.querySelector('h3');
+    var author = article.dataset.author ||
+      article.querySelector('.writing-byline strong')?.textContent.trim() ||
+      'I.J. Boniface';
 
-      article.id = 'writing-' + slug;
-    }
+    var category = article.querySelector('.writing-type')?.textContent.trim() ||
+      article.dataset.category ||
+      '';
 
-    return window.location.origin +
-      window.location.pathname +
-      '#' + article.id;
+    var date = article.querySelector('time[datetime]');
+
+    var articleTitle = title ? title.textContent.trim() : '';
+    var articleDate = date ? date.textContent.trim() : '';
+    var body = getArticleBodyText(article);
+    var url = getArticleUrl(article);
+
+    return [
+      articleTitle,
+      'Written by ' + author,
+      category ? 'Category: ' + category : '',
+      articleDate ? 'Publication date: ' + articleDate : '',
+      '',
+      body,
+      '',
+      '© ' + author + '. All rights reserved.',
+      'Original article: ' + url
+    ].filter(function (line) {
+      return line !== null && line !== undefined;
+    }).join('\n');
   }
 
   function copyText(value) {
@@ -289,11 +344,15 @@ function initializeWritingPublicationControls() {
     return button;
   }
 
-  articles.forEach(function (article) {
+  articles.forEach(function (article, index) {
     var title = article.querySelector('h3');
     var content = article.querySelector('.writing-content');
 
     if (!title || !content) return;
+
+    if (!article.id) {
+      article.id = 'writing-featured-article';
+    }
 
     if (article.querySelector('.writing-actions')) return;
 
@@ -301,7 +360,7 @@ function initializeWritingPublicationControls() {
     actions.className = 'writing-actions';
     actions.setAttribute('aria-label', 'Article actions');
 
-    // 1. Read Article
+    // Read Article
     var readButton = makeButton(
       'Read Article',
       'writing-read-button'
@@ -337,7 +396,7 @@ function initializeWritingPublicationControls() {
       }
     });
 
-    // 2. Copy Article
+    // Copy complete article with attribution.
     var copyButton = makeButton('Copy Article');
 
     copyButton.addEventListener('click', function () {
@@ -354,24 +413,7 @@ function initializeWritingPublicationControls() {
         });
     });
 
-    // 3. Copy Link
-    var linkButton = makeButton('Copy Link');
-
-    linkButton.addEventListener('click', function () {
-      copyText(getArticleUrl(article))
-        .then(function () {
-          linkButton.textContent = 'Link Copied!';
-
-          setTimeout(function () {
-            linkButton.textContent = 'Copy Link';
-          }, 2000);
-        })
-        .catch(function () {
-          linkButton.textContent = 'Copy failed';
-        });
-    });
-
-    // 4. Share
+    // Share article.
     var shareButton = makeButton(
       'Share',
       'writing-share-button'
@@ -403,7 +445,6 @@ function initializeWritingPublicationControls() {
 
     actions.appendChild(readButton);
     actions.appendChild(copyButton);
-    actions.appendChild(linkButton);
     actions.appendChild(shareButton);
 
     var excerpt = article.querySelector('.writing-excerpt');
@@ -414,8 +455,8 @@ function initializeWritingPublicationControls() {
       title.insertAdjacentElement('afterend', actions);
     }
 
-    // Reading-time estimate
-    var wordCount = getArticleText(article)
+    // Reading-time estimate excludes attribution information.
+    var wordCount = getArticleBodyText(article)
       .trim().split(/\s+/).filter(Boolean).length;
 
     var metadata = article.querySelector('.writing-meta');
@@ -432,6 +473,81 @@ function initializeWritingPublicationControls() {
   });
 }
 
+
+// OPEN THE ARTICLE IDENTIFIED BY THE CURRENT URL.
+function openWritingArticleFromAddress() {
+  var articleId = window.location.hash.slice(1);
+
+  if (!/^writing-(?:article-\d+|featured-article)$/.test(articleId)) {
+    return;
+  }
+
+  var article = document.getElementById(articleId);
+
+  // The archive may not have finished loading yet.
+  if (!article) return;
+
+  var collection = document.querySelector('.writing-collection');
+
+  if (collection) {
+    var toolbar = collection.parentNode.querySelector(
+      '.writing-archive-tools'
+    );
+
+    if (toolbar) {
+      var search = toolbar.querySelector('#writing-search');
+      var category = toolbar.querySelector('#writing-category');
+
+      if (search) {
+        search.value = '';
+        search.dispatchEvent(
+          new Event('input', { bubbles: true })
+        );
+      }
+
+      if (category) {
+        category.value = 'all';
+        category.dispatchEvent(
+          new Event('change', { bubbles: true })
+        );
+      }
+    }
+  }
+
+  article.hidden = false;
+  article.classList.add('in');
+
+  var content = article.querySelector('.writing-content');
+  var readButton = article.querySelector('.writing-read-button');
+  var actions = article.querySelector('.writing-actions');
+
+  if (content) {
+    content.hidden = false;
+  }
+
+  article.classList.add('is-reading');
+
+  if (readButton) {
+    readButton.textContent = 'Close Article';
+    readButton.setAttribute('aria-expanded', 'true');
+  }
+
+  if (content && actions) {
+    content.insertAdjacentElement('afterend', actions);
+    actions.classList.add('is-reading-actions');
+  }
+
+  setActiveNavigation('writing', false);
+
+  window.setTimeout(function () {
+    article.scrollIntoView({
+      behavior: window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches ? 'auto' : 'smooth',
+      block: 'start'
+    });
+  }, 100);
+}
 
 // WRITING ARCHIVE SEARCH AND FILTER
 function initializeWritingArchiveFilters() {
@@ -655,6 +771,8 @@ function loadWritingArchive() {
 
       collection.dataset.archiveLoaded = 'true';
 
+      openWritingArticleFromAddress();
+
       console.info(
         'Writing archive loaded successfully: 10 new articles.'
       );
@@ -667,6 +785,8 @@ function loadWritingArchive() {
       initializeWritingArchiveFilters();
 
       collection.dataset.archiveLoaded = 'false';
+
+      openWritingArticleFromAddress();
     });
 }
 

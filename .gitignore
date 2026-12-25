@@ -25,3 +25,10 @@ pnpm-debug.log*
 # Local development artifacts
 *.tmp
 *.temp
+# Development backups and recovery files
+backup-*/
+*.bak
+*.old
+*-before-*.html
+# Script backup files
+*.backup*
