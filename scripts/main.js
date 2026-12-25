@@ -456,7 +456,7 @@ function initializeWritingPublicationControls() {
     }
 
     // Reading-time estimate excludes attribution information.
-    var wordCount = getArticleBodyText(article)
+    var wordCount = content.textContent
       .trim().split(/\s+/).filter(Boolean).length;
 
     var metadata = article.querySelector('.writing-meta');

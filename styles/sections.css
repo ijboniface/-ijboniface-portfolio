@@ -1931,6 +1931,8 @@ footer .social-link:focus-visible{
 
 .photo-album-section {
   margin-top: 58px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 8214px;
 }
 
 .photo-album-heading {
